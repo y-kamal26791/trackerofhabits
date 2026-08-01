@@ -8,9 +8,9 @@ Built with Rust
 Desktop GUI application
 
 ### Technologies
-Rust
-eframe
-egui
+- Rust
+- eframe
+- egui
 
 ### Running
 
